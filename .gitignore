@@ -1,0 +1,23 @@
+# ---- 构建缓存（很大，不入库）----
+.toolchain/
+.gradle-home/
+.tmp/
+build/
+app/build/
+.gradle/
+
+# ---- 本机配置 ----
+local.properties
+
+# ---- IDE / 系统 ----
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ---- 日志 ----
+*.log
+
+# ---- 运行期调试产物 ----
+last_read.txt
+last_pair.txt.kotlin/

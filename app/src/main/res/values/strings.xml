@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">同店比价</string>
+    <string name="a11y_service_label">同店比价 · 读取购物车文字</string>
+</resources>

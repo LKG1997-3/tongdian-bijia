@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_service_desc">用于在你自己操作时，把当前屏幕上的商品文字读出来做比价。只在你在 App 内手动点“读取当前页面”时工作，不做后台监听，不上传任何数据。</string>
+</resources>

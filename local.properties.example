@@ -1,0 +1,2 @@
+# 把这一行改成你自己的 Android SDK 路径（Windows 下反斜杠要转义）
+sdk.dir=C\:\\Users\\你的用户名\\AppData\\Local\\Android\\Sdk
