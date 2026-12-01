@@ -1,5 +1,8 @@
 # 同店比价（Android）
 
+> 仓库地址：https://github.com/LKG1997-3/tongdian-bijia
+> 下载：https://github.com/LKG1997-3/tongdian-bijia/releases
+
 把**美团外卖购物车**和**淘宝闪购同一家店**的商品拉平了比价：逐件算单价、按到手价（含打包费/配送费/满减）算总价，最后告诉你「在哪家下单更便宜」以及「要不要拆成两单」。
 
 > 全程离线识别，不登录、不联网、不上传。价格以你截图那一刻为准。
@@ -26,7 +29,7 @@
 
 ## 怎么用
 
-装 `dist/TongDianBiJia-1.3.apk`（约 59 MB，主因是内置离线中文 OCR 模型；Android 8.0 以上）。
+从 [Releases](https://github.com/LKG1997-3/tongdian-bijia/releases) 下载 `TongDianBiJia-1.3.apk`（约 59 MB，主因是内置离线中文 OCR 模型；Android 8.0 以上）。仓库里 `dist/` 也放了一份。
 
 ### 方式 A：一键采集（推荐，2 次点击，不截图）
 
